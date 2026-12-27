@@ -18,4 +18,4 @@ python3 main.py
 
 That writes the line above to `/output/entry.txt` after checking it is a single line within 200 characters.
 
-Why this recipe: ratio, leavening, rest time, pan heat and the bubble cue are all in the sentence, and the frozen butter grated straight into the batter is the trick that keeps the crumb tender.
+Notes from the pan: the ten-minute rest lets the flour drink, the grated frozen butter melts in pockets instead of pooling, and a bubble that keeps its hole is the signal to turn the pancake exactly once.
