@@ -19,3 +19,6 @@ python3 main.py
 That writes the line above to `/output/entry.txt` after checking it is a single line within 200 characters.
 
 Why this recipe: ratio, leavening, rest time, pan heat and the bubble cue are all in the sentence, and the frozen butter grated straight into the batter is the trick that keeps the crumb tender.
+
+Pancakes: grated frozen butter is the trick, bubbles are the cue.
+Entry writer for the pancake recipe contest; cap is 200 chars.
